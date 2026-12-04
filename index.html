@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Guilhem Mesnier, portfolio de communication numérique</title>
+<title>Portfolio de Guilhem Mesnier · Communication numérique</title>
 <meta name="description" content="Portfolio de Guilhem Mesnier, diplômé du Master information et communication de l'Université Clermont Auvergne : identité de marque, design graphique, stratégie numérique, communication des organisations et du service public.">
 <meta name="keywords" content="Guilhem Mesnier, portfolio, communication numérique, identité de marque, design graphique, stratégie de marque, communication interne, service public, Master information communication, Clermont-Ferrand, Université Clermont Auvergne">
 <meta name="author" content="Guilhem Mesnier">
@@ -13,12 +13,20 @@
 <meta name="theme-color" content="#0d1230">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Guilhem Mesnier, portfolio de communication numérique">
+<meta property="og:title" content="Portfolio de Guilhem Mesnier">
 <meta property="og:description" content="Identité de marque, design graphique, stratégie numérique et communication des organisations : trente-six travaux, un mémoire de recherche et deux stages.">
-<meta property="og:image" content="img/profil/portrait-vert.png">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://guilhem-mesnier.github.io/img/profil/logo-rond-sarcelle-or.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Le logo papillon sarcelle et or de Guilhem Mesnier">
+<meta property="og:site_name" content="Portfolio de Guilhem Mesnier">
+<meta property="og:url" content="https://guilhem-mesnier.github.io/">
+<meta name="twitter:image" content="https://guilhem-mesnier.github.io/img/profil/logo-rond-sarcelle-or.png">
+<meta name="twitter:title" content="Portfolio de Guilhem Mesnier">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon-papillon.png">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="img/logo/gg-detoure.png">
-<link rel="stylesheet" href="data/v17/polices.css?v=202611121700">
+<link rel="stylesheet" href="data/v18/polices.css?v=202611121700">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Guilhem Mesnier","jobTitle":"Chargé de communication numérique","alumniOf":{"@type":"CollegeOrUniversity","name":"Université Clermont Auvergne"},"knowsAbout":["Identité de marque","Design graphique","Stratégie numérique","Communication interne","Communication publique","Analyse de discours"],"sameAs":["https://www.linkedin.com/in/guilhem-mesnier","https://guilhemmesnier.substack.com/","https://youtube.com/@portfolio_guilhem_mesnier","https://linktr.ee/guilhemmesnier"]}
 </script>
@@ -2403,6 +2411,20 @@ html body #barre.verre-clair .marque span,html body #menu.verre-clair a,html bod
 .heros-u .u-carte:hover{transform:translateY(-50%) rotate(0deg) scale(1.03);box-shadow:0 0 0 2px #fff,0 0 40px 4px rgba(170,200,255,.35),0 28px 60px -18px rgba(0,0,0,.85)}
 @media (max-width:760px){.heros-u .u-carte{right:5%;top:8%;transform:rotate(2deg);height:44%}.heros-u .u-carte:hover{transform:rotate(0) scale(1.03)}.heros-u .contenu img.u-logo-film{max-height:70px}}
 @media (max-width:760px){.heros-u .diap.u-scene .u-carte,.heros-u .diap.u-scene .u-logo-film{display:none}.heros-u .diap.u-scene::after{background:linear-gradient(0deg,rgba(4,7,20,.8),rgba(4,7,20,.2) 45%,transparent 60%)}}
+/* v18 : « Fait avec » au-dessus du logo du logiciel */
+.m-sous.m-sous-haut{margin:0 0 18px}
+@media (max-width:820px){.m-sous.m-sous-haut{display:block}}
+/* v18 : cartes des chapitres toutes de la même taille, mieux rangées */
+.une-chap{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important;gap:18px;counter-reset:none}
+.une-chap li{display:flex}
+.une-chap button{width:100%;min-height:200px;position:relative;overflow:hidden;padding:22px 22px 18px;gap:12px}
+.une-chap button::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--acc,#ffd36a),transparent 80%);opacity:.8}
+.une-chap .n{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:15px;font-size:20px;background:color-mix(in srgb,var(--acc,#ffd36a) 15%,transparent);border:1px solid color-mix(in srgb,var(--acc,#ffd36a) 35%,transparent)}
+.une-chap b{font-size:17px}
+.une-chap p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.une-chap small{display:flex;justify-content:space-between;align-items:center;width:100%;padding-top:12px;border-top:1px solid rgba(255,255,255,.1)}
+.une-chap small::after{content:"Lire  →";font-weight:700;letter-spacing:.02em;opacity:.9;color:var(--acc,#ffd36a)}
+@media (max-width:820px){.une-chap{grid-template-columns:1fr!important}.une-chap button{min-height:0}}
 </style>
 </head>
 <body>
@@ -2446,16 +2468,16 @@ html body #barre.verre-clair .marque span,html body #menu.verre-clair a,html bod
 </div>
 <noscript><p style="padding:100px 20px">Ce portfolio a besoin de JavaScript pour afficher les travaux. Guilhem Mesnier, Master information et communication, Université Clermont Auvergne : identité de marque, design graphique, stratégie numérique, communication des organisations.</p></noscript>
 
-<script src="data/v17/travaux.js?v=202611121700"></script>
-<script src="data/v17/donnees.js?v=202611121700"></script>
-<script src="data/v17/hd.js?v=202611121700"></script>
-<script src="data/v17/articles.js?v=202611121700"></script>
-<script src="data/v17/articles-remis.js?v=202611121700"></script>
-<script src="data/v17/fiches.js?v=202611121700"></script>
-<script src="data/v17/documents.js?v=202611121700"></script>
-<script src="data/v17/decors.js?v=202611121700"></script>
-<script src="data/v17/tmdb.js?v=202611131800"></script>
-<script src="data/v17/tmdb-scenes.js?v=202611141200"></script>
+<script src="data/v18/travaux.js?v=202611121700"></script>
+<script src="data/v18/donnees.js?v=202611121700"></script>
+<script src="data/v18/hd.js?v=202611121700"></script>
+<script src="data/v18/articles.js?v=202611121700"></script>
+<script src="data/v18/articles-remis.js?v=202611121700"></script>
+<script src="data/v18/fiches.js?v=202611121700"></script>
+<script src="data/v18/documents.js?v=202611121700"></script>
+<script src="data/v18/decors.js?v=202611121700"></script>
+<script src="data/v18/tmdb.js?v=202611131800"></script>
+<script src="data/v18/tmdb-scenes.js?v=202611141200"></script>
 <script>
 "use strict";
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -2930,7 +2952,7 @@ function pageTravail(t){
   const c=COLLECTIONS.filter(c=>c.s.includes(t.slug));
   const voisins=[...new Set(c.flatMap(c=>c.s))].filter(s=>s!==t.slug).map(s=>parSlug[s]).filter(Boolean).slice(0,10);
   const puce=g=>`<a class="puce" href="#/chercher/${encodeURIComponent(g)}">${echap(g)}</a>`;
-  document.title=`${t.titre}, Guilhem Mesnier`;
+  document.title=`${t.titre} · Portfolio de Guilhem Mesnier`;
   return `<div class="${classes}" data-s="${t.slug}" style="${habStyle(t.slug).replace(/"/g,"&quot;")}"><h1 class="cache-visuel">${echap(t.titre)}</h1>
   ${FOND_PAGE?`<div class="fond-page" style="background-image:url('${FOND_PAGE}')"></div>`:""}${t.slug==="boz"?`<div class="damier g"></div><div class="damier d"></div>`:""}
   <section class="ecrin"><div class="fondu">${video?`<video src="${video}" autoplay muted loop playsinline preload="auto" poster="${t.slug==="nuit-des-musees"?"img/louvre-nuit-premiere-image.jpg":t.slug==="kithara"?"img/kithara/video-premiere-image.jpg":grand(t)}"></video>`:sc||`<div class="art" style="background:${deg(t)}"></div>`}${t.slug==="zefil"?`<video class="incruste" src="video/pub-zefil.mp4" autoplay muted loop playsinline aria-hidden="true"></video>`:""}</div><div class="voile"></div>
@@ -2956,7 +2978,7 @@ function pageTravail(t){
 
 /* ---------- collections, marques, playlists, travaux ---------- */
 function pageListe(titre,texte,items,c){
-  document.title=`${titre}, Guilhem Mesnier`;
+  document.title=`${titre} · Portfolio de Guilhem Mesnier`;
   return `<section class="tete faisceau" style="--c1:${c?c[0]:"#0d2a6b"};--c2:${c?c[1]:"#1f7a8c"}"><h1>${titre}</h1><p>${texte}</p></section><div class="grille">${items.map(t=>tuile(t)).join("")}</div>`;
 }
 /* Une playlist : son affiche, ce qu'elle raconte, puis les travaux dans l'ordre, comme une liste d'épisodes. */
@@ -2980,14 +3002,14 @@ function murAffiches(ims,rangs=3){
   const r=[...Array(rangs)].map((_,i)=>{const d=[...l.slice(i*3),...l.slice(0,i*3)],h=d.map(s=>`<img src="${s}" alt="" loading="lazy">`).join("");return `<div class="mur-rang${i%2?" inv":""}" style="--t:${88+i*16}s"><div>${h}${h}</div></div>`}).join("");
   return `<div class="mur-aff" aria-hidden="true"><div class="mur-in">${r}</div></div>`}
 function pageMonde(o){
-  document.title=`${o.nom}, Guilhem Mesnier`;
+  document.title=`${o.nom} · Portfolio de Guilhem Mesnier`;
   const l=o.items,rang=t=>{const i=INDISPENSABLES.indexOf(t.slug);return i<0?99:i};
   const annees=[...new Set(l.map(t=>t.annee).filter(Boolean))].sort();
   const tags=[l.length>1?`${l.length} travaux`:"1 travail",...new Set(l.map(t=>t.niveau)),annees.length>1?`${annees[0]} à ${annees.at(-1)}`:annees[0]].filter(Boolean).slice(0,5);
   const top=o.ordre?l:[...l].sort((a,b)=>rang(a)-rang(b)).slice(0,6);
   const mur=/^(Collection|Playlist)/.test(o.type||"");
   return `<div class="m-page${mur?" a-mur":""}" style="--a:${o.c?o.c[0]:"#0d2a6b"};--b:${o.c?o.c[1]:"#1f7a8c"}">${mur?murAffiches(l.filter(t=>POSTERS.has(t.slug)).map(t=>`img/posters/${t.slug}.webp`)):`<div class="m-fond" style="background-image:url('${o.fond}')"></div>`}<section class="monde${o.affiche?" a-affiche":""}${o.centre?" m-centre":""}">
-    <div class="m-texte">${o.centre?"":`<small>${echap(o.type)}</small>`}${o.icone?`<img class="m-icone" src="${o.icone}" alt="">`:""}${o.logo?`<h1 class="m-h"><img class="m-logo" src="${o.logo}" alt="${echap(o.nom)}"></h1>`:`<h1 class="m-nom">${echap(o.nom)}</h1>`}${o.centre?`<small class="m-sous">${echap(o.type)}</small>`:""}
+    <div class="m-texte">${o.type==="Fait avec"?`<small class="m-sous m-sous-haut">Fait avec</small>`:o.centre?"":`<small>${echap(o.type)}</small>`}${o.icone?`<img class="m-icone" src="${o.icone}" alt="">`:""}${o.logo?`<h1 class="m-h"><img class="m-logo" src="${o.logo}" alt="${echap(o.nom)}"></h1>`:`<h1 class="m-nom">${echap(o.nom)}</h1>`}${o.centre&&o.type!=="Fait avec"?`<small class="m-sous">${echap(o.type)}</small>`:""}
       <div class="m-tags">${tags.map(g=>`<span>${echap(g)}</span>`).join("")}</div><p>${echap(o.texte)}</p>
       <div class="m-btns">${l[0]?`<a class="btn blanc" href="#/t/${(o.ordre?l[0]:top[0]).slug}">${I.lecture} Commencer</a>`:""}<button class="btn verre" data-aller="mur">Tous les travaux</button></div></div>
     ${o.affiche?`<img class="m-affiche" src="${o.affiche}" alt="">`:""}</section>
@@ -2998,7 +3020,7 @@ function pageMonde(o){
 }
 /* Une collection ou une playlist de sites : même page qu'un monde, mais avec les cartes des sites. */
 function pageSitesMonde(o,type){
-  document.title=`${o.nom}, Guilhem Mesnier`;
+  document.title=`${o.nom} · Portfolio de Guilhem Mesnier`;
   const l=o.sites.map(id=>SITES.find(x=>x.id===id)).filter(Boolean),pl=type==="Playlist";
   const autres=pl?railAffiches("Les autres playlists","",PLAYLISTS.filter(x=>x.id!==o.id).map(carteListe),"#/playlists"):railAffiches("Les autres collections","",COLLECTIONS.filter(x=>x.id!==o.id).map(posterCol),"#/collections");
   return `<div class="m-page" style="--a:${o.c[0]};--b:${o.c[1]}"><div class="m-fond" style="background-image:url('img/posters/${pl?"pl":"col"}-${o.id}.webp')"></div><section class="monde${pl?" a-affiche":" m-centre"}">
@@ -3027,17 +3049,17 @@ function pageLogiciel(k){
   return pageMonde({id:"logiciel-"+k,type:"Fait avec",nom,texte:l.length>1?`Les ${l.length} travaux réalisés avec ${nom}.`:`Le travail réalisé avec ${nom}.`,icone:`img/logiciels/${k}.webp`,fond:(HEROS.find(h=>l.some(t=>t.slug===h.s))||{fond:"img/memoire/fond-hollywood.webp"}).fond,c:["#14315c","#1f7a8c"],items:l,rails:" ",centre:true});
 }
 function pageTravaux(filtre=""){
-  document.title="Mes travaux, Guilhem Mesnier";
+  document.title="Mes travaux · Portfolio de Guilhem Mesnier";
   return `<section class="tete"><h1>Mes travaux</h1><p>${TRAVAUX.length} travaux, classés par compétence. Un travail de stage est un travail comme un autre : chacun a sa page, sa consigne et ses images.</p>
    <div class="puces" id="filtres"><button data-f="" class="${filtre?"":"on"}">Tout</button>${COLLECTIONS.filter(c=>c.s.length).map(c=>`<button data-f="${c.id}" class="${filtre===c.id?"on":""}">${c.nom}</button>`).join("")}</div></section><div class="grille" id="g"></div>`;
 }
 function remplirTravaux(f){const c=COLLECTIONS.find(c=>c.id===f);$("#g").innerHTML=(c?liste(c.s):TRAVAUX).map(t=>tuile(t)).join("");
   $$("#filtres button").forEach(b=>b.classList.toggle("on",b.dataset.f===f))}
 const ongletsCP=o=>`<nav class="onglets-cp" aria-label="Collections ou playlists"><a href="#/collections" class="${o?"":"on"}">Collections</a><a href="#/playlists" class="${o?"on":""}">Playlists</a></nav>`;
-function pageCollections(){document.title="Les collections, Guilhem Mesnier";
+function pageCollections(){document.title="Les collections · Portfolio de Guilhem Mesnier";
   return `<section class="tete faisceau" style="--c1:#0d2a6b;--c2:#1f7a8c"><h1>Toutes les collections</h1><p>Les travaux regroupés par compétence, comme les collections d'une plateforme de streaming.</p>${ongletsCP(0)}</section>
   <div class="grille-affiches">${COLLECTIONS.map(posterCol).join("")}</div>`}
-function pagePlaylists(){document.title="Les playlists, Guilhem Mesnier";
+function pagePlaylists(){document.title="Les playlists · Portfolio de Guilhem Mesnier";
   return `<section class="tete faisceau" style="--c1:#3a1c71;--c2:#1f7a8c"><h1>Toutes les playlists</h1><p>Des parcours tout prêts, selon qui vous êtes et le temps que vous avez.</p>${ongletsCP(1)}</section>
   <div class="grille-affiches">${PLAYLISTS.map(carteListe).join("")}</div>`}
 
@@ -3063,7 +3085,7 @@ const SITES=[
  {id:"guide-epub",nom:"Du texte brut au livre EPUB",type:"Guide pratique",d:"Un guide de 71 pages qui montre, pas à pas, comment transformer un texte brut en vrai livre numérique, avec sa page de présentation.",v:"img/sites/guide-epub.jpg"}];
 const SITES_TXT="Ces sites sont des projets personnels, faits à côté de mes études : ils ne sont ni des travaux universitaires ni des commandes. Ils s'affichent ici dans une fenêtre, et chacun peut s'ouvrir en grand.";
 const carteSite=x=>`<a class="site-carte" href="#/site/${x.id}"><span class="apercu" style="background-image:url('${x.v}')"></span><span class="txt"><span class="badge-perso">Site personnel · ${x.type}</span><h3>${x.nom}</h3><p>${x.d}</p></span></a>`;
-function pageSite(id){const x=SITES.find(s=>s.id===id);if(!x)return pageUnivers("sites");document.title=`${x.nom}, site personnel de Guilhem Mesnier`;
+function pageSite(id){const x=SITES.find(s=>s.id===id);if(!x)return pageUnivers("sites");document.title=`${x.nom} · Site personnel · Portfolio de Guilhem Mesnier`;
  return `<section class="site-page"><a class="btn pa-verre" href="#/univers/sites">← Tous les sites personnels</a><div style="margin-top:22px"><span class="badge-perso">Site personnel · ${x.type}</span><h1 style="margin:10px 0 0">${x.nom}</h1></div>
  <div class="avert"><b style="font-size:20px">ⓘ</b><span>${SITES_TXT}</span></div>
  <div class="actions"><a class="btn blanc" href="sites/${x.id}/index.html" target="_blank" rel="noopener">Ouvrir le site en grand ↗</a>${x.autre?`<a class="btn pa-verre" href="#/site/${x.autre[0]}">${x.autre[1]}</a>`:""}</div>
@@ -3176,7 +3198,7 @@ const posterMaison=(M,n)=>`<a class="vignette" href="#/studio/${M.k}" aria-label
 const montagesMaisons=(sauf)=>railAffiches("Les collections","Une collection par maison de cinéma : toutes mes créations faites à partir de ses films et de ses marques.",MAISONS.filter(M=>M.k!==sauf&&creationsMaison(M).length).map(M=>{const l=creationsMaison(M),po=l.filter(x=>x.port);if(POSTER_M.includes(M.k))return posterMaison(M,l.length);return montageU(M.nom,"Collection",`#/studio/${M.k}`,(po.length>=4?po:l).map(x=>univ(x.k)),M.c)}),"#/univers/studios");
 const top10U=l=>{const po=l.filter(x=>x.port);return(po.length>=6?po:l).slice(0,10)};
 function pageMaison(k,mk){const M=MAISONS.find(x=>x.k===k);if(!M)return pageUnivers("");const tout=creationsMaison(M),o=mk?creationsMaison(M,mk):tout,mm=M.m.find(x=>x[0]===mk);
-  document.title=`${mm?mm[1]:M.nom}, mes détournements, Guilhem Mesnier`;GAL_N=0;
+  document.title=`${mm?mm[1]:M.nom} · Mes détournements · Portfolio de Guilhem Mesnier`;GAL_N=0;
   const diaps=o.filter(x=>x.port).slice(0,8).concat(o.filter(x=>!x.port&&x.i===undefined).slice(0,2));
   const tete=`<div class="u-tete" style="--c1:${M.c[0]};--c2:${M.c[1]}"><a class="btn pa-verre" href="#/univers">← Mon univers</a>${mm?`<img class="u-tete-l" src="${LR(mm[0])}" alt="${echap(mm[1])}" onerror="this.remove()">`:logoMaison(M,"u-tete-l")}<p>${echap(mm?mm[1]+", une marque de "+M.nom+".":M.d)}</p></div>`;
   const marquesT=M.m.length>1?`<section class="section"><div class="titre-rangee"><h2>Les marques de ${echap(M.nom)}</h2></div><div class="maisons-tuiles sous">${M.m.map(m=>{const n=creationsMaison(M,m[0]).length,c=coulMarque(M,m[0]);return n?`<a class="maison-tuile${mk===m[0]?" on":""}" href="#/studio/${M.k}/${m[0]}" style="--c1:${c[0]};--c2:${c[1]}" aria-label="${echap(m[1])}"><img src="${LR(m[0])}" alt="${echap(m[1])}" onerror="this.replaceWith(Object.assign(document.createElement('b'),{className:'m-nom',textContent:this.alt}))"><span class="n">${n}</span></a>`:""}).join("")}</div></section>`:"";
@@ -3187,7 +3209,7 @@ function pageMaison(k,mk){const M=MAISONS.find(x=>x.k===k);if(!M)return pageUniv
   ${ids.length?avantApres(ids,"Avant, après","À gauche l'affiche officielle, à droite ma version. Faites glisser pour comparer."):""}
   <section class="section"><p class="mention">Fan art, à usage non commercial : les noms sont transformés exprès, les marques et les visuels d'origine appartiennent à leurs propriétaires. Logos officiels : TMDB.</p>${tuilesMaisons(M.k)}</section>`}
 function pageStudio(k){const ALIAS={pixar:"disney",marvel:"disney",lucasfilm:"disney",universal:"nbcu"};const[,,,sous]=location.hash.split("/");return pageMaison(ALIAS[k]||k,sous)}
-function pageStudioAncienne(k){const o=oeuvresStudio(k);if(!o.length||typeof TMDB_STUDIOS==="undefined")return pageUnivers("");const[c1,c2]=STUDIO_TEINTES[k]||["#111","#333"];document.title=`${TMDB_STUDIOS[k]}, mes détournements, Guilhem Mesnier`;
+function pageStudioAncienne(k){const o=oeuvresStudio(k);if(!o.length||typeof TMDB_STUDIOS==="undefined")return pageUnivers("");const[c1,c2]=STUDIO_TEINTES[k]||["#111","#333"];document.title=`${TMDB_STUDIOS[k]} · Mes détournements · Portfolio de Guilhem Mesnier`;
   const ids=o.filter(x=>x.port).map(x=>x.k.split("/")[1]).filter(i=>TMDB_AVANT[i]);
   return `<section class="studio-heros ${k}" style="--c1:${c1};--c2:${c2}"><a class="btn pa-verre" href="#/univers">← Mon univers</a><img src="img/univers/studios/${k}.png" alt="${echap(TMDB_STUDIOS[k])}"><p>${o.length} création${o.length>1?"s":""} faite${o.length>1?"s":""} à partir de ce studio. Les noms sont transformés exprès : c'est du fan art, à usage non commercial.</p></section>
   <section class="section"><div class="holos">${o.map((it,i)=>`<div class="holo" data-g="${i}"><img src="${univ(it.k)}" alt="${echap(it.t)}" data-g="${i}" loading="lazy"><div class="cap"><b>${echap(it.t)}</b>${echap(it.s)}</div></div>`).join("")}</div></section>
@@ -3269,7 +3291,7 @@ const etapesEtude=()=>`<ol class="ec-etapes">${ETAPES.map((x,i)=>`<li><b>${i+1}<
 const railEtudes=()=>`<section class="section apparait"><div class="titre-rangee"><h2>Les études de cas</h2><span class="rg-outils"><a href="#/univers/etudes">Tout voir</a></span></div><p class="chapeau">Comment une affiche est née : l'original du studio, puis ma version, étape par étape.</p><div class="rail"><div class="piste">${ETUDES.filter(e=>!e[4]).slice(0,12).map(e=>`<a class="tuile portrait ec-tuile" href="#/univers/etudes" aria-label="${echap(e[1])}"><span class="art" style="background-image:url('img/etudes/${e[0]}-apres.webp');filter:none"></span>${AVEC_AVANT.has(e[0])?`<img class="ec-mini" src="img/etudes/${e[0]}-avant.webp" alt="" loading="lazy">`:""}</a>`).join("")}</div></div></section>`;
 const planchesLogos=()=>`<section class="section"><div class="titre-rangee"><h2>Les planches de logos</h2></div><p class="chapeau">Chaque marque redessinée avec toutes ses déclinaisons : chaînes, labels, versions dorées et argentées.</p><div class="pl-grille">${PLANCHES.map(([id,ti])=>`<button type="button" class="pl" data-planche="${id}" aria-label="Agrandir ${echap(ti)}"><img src="img/anciens/d${id}.webp" alt="${echap(ti)}" loading="lazy"><span>${echap(ti)}</span></button>`).join("")}</div></section>`;
 function pageUnivers(r){
-  document.title="Mon univers, Guilhem Mesnier";
+  document.title="Mon univers · Portfolio de Guilhem Mesnier";
   const tete=`<section class="u-heros${r?" court":""}">${murAffiches(aff.filter(a=>!/Miss USA/.test(a[1])).map(a=>univ("affiches/"+a[0])))}<div class="u-txt">${mondes("univers")}<h1>Mon univers</h1><p>Mes créations personnelles, faites pour le plaisir et pour apprendre, à part des travaux universitaires. Ce sont des exercices de direction artistique, sans usage commercial.</p>
     <div class="puces">${[["affiches","Affiches"],["fonds","Fonds d'écran"],["studios","Logos"],["v-recreations","Vidéos"],["etudes","Études de cas"],["marques","Par marque"],["sites","Sites web"]].map(([id,n])=>`<a href="#/univers/${id}"><button class="${r===id?"on":""}">${n}</button></a>`).join("")}</div></div></section>`;
   /* 13 novembre au soir : les tuiles de marques de Mon univers, comme celles de l'accueil */
@@ -3336,7 +3358,7 @@ const AP_MANIFESTE="Je viens de l’histoire. J’y ai appris à lire les source
 const AP_METHODE=[["Écouter","Comprendre la demande, les gens et le terrain, avant d’ouvrir un logiciel."],["Diagnostiquer","Lire ce qui existe : un site, une marque, des chiffres, des habitudes."],["Concevoir","Poser une idée simple : un message, un ton, une identité."],["Produire","Faire pour de vrai : l’affiche, la vidéo, le livret, la newsletter."],["Mesurer","Regarder ce qui a marché, puis ajuster."]];
 const AP_BENTO=[["Ce que je fais","Je conçois des identités de marque, des chartes, des affiches, des contenus et des stratégies de communication, du premier croquis au document final.","large"],["Mon terrain","Deux stages dans le service public et le médico-social, un mémoire sur les grands studios de cinéma, et des marques imaginées de A à Z.",""],["D’où je viens","Une licence d’histoire à La Rochelle, puis un Master de communication numérique à Clermont-Ferrand : des sources et du récit à la marque et à l’image.",""],["Ce que je cherche","Un poste en communication, en design ou en stratégie numérique, dans une agence, une collectivité, une association ou une marque.","large or"]];
 function pageAPropos(){
-  document.title="À propos, Guilhem Mesnier";
+  document.title="À propos · Portfolio de Guilhem Mesnier";
   const outils=[...new Set(Object.values(typeof LOGICIELS!=="undefined"?LOGICIELS:{}).flat())];
   return `<div class="pa"><div class="pa-aurore" aria-hidden="true"><i></i><i></i><i></i></div>
   <section class="pa-heros"><div class="pa-h-txt"><span class="pa-sur">À propos</span><h1>Guilhem<br>Mesnier</h1><p class="pa-chapo">${echap(PROFIL)}</p>
@@ -3383,7 +3405,7 @@ const QUI=[
  ["autre","Quelqu'un d'autre","Une idée, une collaboration","Écrivez-moi sur LinkedIn ou passez par mon Linktree.","#/collections","Les collections"]
 ];
 function pageContact(){
-  document.title="Contact, Guilhem Mesnier";
+  document.title="Contact · Portfolio de Guilhem Mesnier";
   const telLien="tel:+33"+TEL.replace(/\s/g,"").slice(1);
   const vcard="data:text/vcard;charset=utf-8,"+encodeURIComponent(`BEGIN:VCARD\nVERSION:3.0\nN:Mesnier;Guilhem;;;\nFN:Guilhem Mesnier\nTITLE:Communication numérique\nEMAIL:${COURRIEL}\nTEL:+33${TEL.replace(/\s/g,"").slice(1)}\nURL:${LINKEDIN}\nEND:VCARD`);
   return `<div class="pa pc"><div class="pa-aurore" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -3505,8 +3527,8 @@ const LEGAL={
   <p>Ces conditions sont soumises au droit français. En cas de difficulté, une solution amiable sera d'abord recherchée, en écrivant à ${AMAIL}.</p>`]
 };
 const LEGAL_MENU=[["mentions","Mentions légales"],["confidentialite","Confidentialité"],["cookies","Cookies"],["conditions","Conditions d'utilisation"]];
-function pageLegale(id){const [t,c,h]=LEGAL[id];document.title=`${t}, Guilhem Mesnier`;return `<section class="tete"><h1>${t}</h1><p>${c}</p><p class="maj">Mise à jour le 6 novembre 2026.</p><nav class="legal-nav" aria-label="Pages légales">${LEGAL_MENU.map(([i,n])=>`<a href="#/${i}" class="${i===id?"on":""}"${i===id?' aria-current="page"':""}>${n}</a>`).join("")}</nav></section><section class="texte legal">${h}</section>`}
-function pagePlan(){document.title="Plan du site, Guilhem Mesnier";
+function pageLegale(id){const [t,c,h]=LEGAL[id];document.title=`${t} · Portfolio de Guilhem Mesnier`;return `<section class="tete"><h1>${t}</h1><p>${c}</p><p class="maj">Mise à jour le 6 novembre 2026.</p><nav class="legal-nav" aria-label="Pages légales">${LEGAL_MENU.map(([i,n])=>`<a href="#/${i}" class="${i===id?"on":""}"${i===id?' aria-current="page"':""}>${n}</a>`).join("")}</nav></section><section class="texte legal">${h}</section>`}
+function pagePlan(){document.title="Plan du site · Portfolio de Guilhem Mesnier";
   return `<section class="tete"><h1>Plan du site</h1></section><section class="texte"><h2>Les pages</h2><ul>${[["#/","Accueil"],["#/travaux","Mes travaux"],["#/collections","Les collections"],["#/playlists","Les playlists"],["#/univers","Mon univers"],["#/a-propos","À propos"],["#/contact","Contact"],["#/mentions","Mentions légales"],["#/confidentialite","Confidentialité"],["#/cookies","Cookies"],["#/conditions","Conditions d'utilisation"]].map(([h,n])=>`<li><a href="${h}">${n}</a></li>`).join("")}</ul>
   <h2>Les collections</h2><ul>${COLLECTIONS.map(c=>`<li><a href="#/collection/${c.id}">${c.nom}</a></li>`).join("")}</ul>
   <h2>Les travaux</h2><ul>${TRAVAUX.map(t=>`<li><a href="#/t/${t.slug}">${echap(t.titre)}</a>, ${echap(t.niveau)}, ${echap(t.sem)}</li>`).join("")}</ul>
@@ -3822,7 +3844,7 @@ function route(){
   const h=location.hash.replace(/^#/,"")||"/", [,a,b]=h.split("/");
   let html="";
   volant.on(!a||a==="univers"||a==="studio");
-  document.title="Guilhem Mesnier, portfolio de communication numérique";
+  document.title="Portfolio de Guilhem Mesnier · Communication numérique";
   if(!a)html=pageAccueil();
   else if(a==="t"&&parSlug[b])html=pageTravail(parSlug[b]);
   else if(a==="travaux")html=pageTravaux(b||"");
