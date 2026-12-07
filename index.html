@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="img/logo/apple-touch-icon-papillon.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="img/logo/gg-detoure.png">
-<link rel="stylesheet" href="data/v18/polices.css?v=202611121700">
+<link rel="stylesheet" href="data/v19/polices.css?v=202611121700">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Guilhem Mesnier","jobTitle":"Chargé de communication numérique","alumniOf":{"@type":"CollegeOrUniversity","name":"Université Clermont Auvergne"},"knowsAbout":["Identité de marque","Design graphique","Stratégie numérique","Communication interne","Communication publique","Analyse de discours"],"sameAs":["https://www.linkedin.com/in/guilhem-mesnier","https://guilhemmesnier.substack.com/","https://youtube.com/@portfolio_guilhem_mesnier","https://linktr.ee/guilhemmesnier"]}
 </script>
@@ -851,7 +851,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 footer nav a:hover{color:#fff}
 footer .ver{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 footer .ver button{padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.15);font-size:12px}
-footer .ver button.on{background:#f9f9f9;color:#000}
+footer .ver button.on{background:#f9f9f9;color:#000} footer .lang{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.3);font-size:14px;font-weight:600;text-decoration:none}footer .lang:hover,footer .lang:focus-visible{background:#f9f9f9;color:#000}
 .mention{font-size:12px;color:var(--pale);line-height:1.5;max-width:90ch}
 
 /* ---------- les trois variantes ---------- */
@@ -2468,16 +2468,16 @@ html body #barre.verre-clair .marque span,html body #menu.verre-clair a,html bod
 </div>
 <noscript><p style="padding:100px 20px">Ce portfolio a besoin de JavaScript pour afficher les travaux. Guilhem Mesnier, Master information et communication, Université Clermont Auvergne : identité de marque, design graphique, stratégie numérique, communication des organisations.</p></noscript>
 
-<script src="data/v18/travaux.js?v=202611121700"></script>
-<script src="data/v18/donnees.js?v=202611121700"></script>
-<script src="data/v18/hd.js?v=202611121700"></script>
-<script src="data/v18/articles.js?v=202611121700"></script>
-<script src="data/v18/articles-remis.js?v=202611121700"></script>
-<script src="data/v18/fiches.js?v=202611121700"></script>
-<script src="data/v18/documents.js?v=202611121700"></script>
-<script src="data/v18/decors.js?v=202611121700"></script>
-<script src="data/v18/tmdb.js?v=202611131800"></script>
-<script src="data/v18/tmdb-scenes.js?v=202611141200"></script>
+<script src="data/v19/travaux.js?v=202611121700"></script>
+<script src="data/v19/donnees.js?v=202611121700"></script>
+<script src="data/v19/hd.js?v=202611121700"></script>
+<script src="data/v19/articles.js?v=202611121700"></script>
+<script src="data/v19/articles-remis.js?v=202611121700"></script>
+<script src="data/v19/fiches.js?v=202611121700"></script>
+<script src="data/v19/documents.js?v=202611121700"></script>
+<script src="data/v19/decors.js?v=202611121700"></script>
+<script src="data/v19/tmdb.js?v=202611131800"></script>
+<script src="data/v19/tmdb-scenes.js?v=202611141200"></script>
 <script>
 "use strict";
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -2671,8 +2671,7 @@ function pageAccueil(){
     <div class="accordeon">${["memoire-metamorphoses","livret-accueil","kithara","zefil","boz","skye-events"].map((s,k)=>{const x=parSlug[s];return x?`<a href="#/t/${s}" class="${k?"":"on"}" style="background-image:url('img/posters/${s}.webp')"><span class="vert">${echap(x.titre)}</span><span class="lab"><b>${echap(x.titre)}</b><small>${echap(x.sous)}</small></span></a>`:""}).join("")}</div></section>
   <section class="section apparait"><div class="titre-rangee"><h2>Mon univers</h2><a href="#/univers">Entrer</a></div><p class="chapeau">Des créations personnelles, à part des travaux universitaires : des affiches de cinéma refaites à partir des visuels officiels (fan art, usage non commercial). Passez la souris pour arrêter le défilé.</p>
     <div class="defile-holo"><div class="ruban">${[...defile,...defile].map(([id,t],k)=>`<a href="#/univers/affiches" aria-label="${echap(t)}"${k>=defile.length?' tabindex="-1" aria-hidden="true"':""}><img src="${univ("affiches/"+id)}" alt="" loading="lazy"></a>`).join("")}</div></div></section>
-  <section class="section apparait"><div class="titre-rangee"><h2>Mes sites personnels</h2><a href="#/univers/sites">Tout voir</a></div><p class="chapeau">Des projets à moi, à côté des études : pensées, essais, guides. Chaque site s'ouvre dans le portfolio.</p></section><div class="sites-grille">${SITES.filter(x=>!x.cache).slice(0,3).map(carteSite).join("")}</div>
-  ${railAffiches("Prochainement","",prochains.map(carteBientot))}`;
+  <section class="section apparait"><div class="titre-rangee"><h2>Mes sites personnels</h2><a href="#/univers/sites">Tout voir</a></div><p class="chapeau">Des projets à moi, à côté des études : pensées, essais, guides. Chaque site s'ouvre dans le portfolio.</p></section><div class="sites-grille">${SITES.filter(x=>!x.cache).slice(0,3).map(carteSite).join("")}</div>`;
 }
 /* Le carrousel : la carte du milieu, les deux voisines qui dépassent, un passage automatique de la gauche vers la droite toutes les six secondes.
    Deux copies à chaque bout rendent la boucle invisible. On peut aussi glisser au doigt, à la souris, ou cliquer sur une voisine. */
@@ -3074,6 +3073,12 @@ const RUBRIQUES=[
  {id:"presse",nom:"Presse et édition",d:"Une de journal et plateformes musicales imaginaires.",items:()=>ateliers["Presse et édition"].map(([k,t,s])=>({k,t,s}))}
 ];
 const SITES=[
+ {id:"majesty-records",url:"https://majesty-records.pages.dev",prive:1,nom:"Majesty Records",type:"Label de musique",d:"Le site de mon label : six labels, 491 albums et 4 671 titres, un lecteur complet, des collections, des playlists et un monde de marque.",v:"img/sites/majesty-records.jpg"},
+ {id:"guigui-cartable",url:"https://guigui-cartable.pages.dev",prive:1,nom:"Guigui Cartable",type:"Fiches de révision",d:"Toutes mes fiches de révision du CE1 à la Terminale, rangées par niveau, matière et cours, avec des quiz jouables.",v:"img/sites/guigui-cartable.jpg"},
+ {id:"atelier-en-nuances",url:"https://atelier-en-nuances.pages.dev",nom:"L'Atelier En nuances",type:"Espace de travail",d:"L'espace de travail de la collab En nuances : tous les dossiers, guides, logos et chartes rangés par marque, avec un agenda et un outil pour comparer les versions.",v:"img/sites/atelier-en-nuances.jpg"},
+ {id:"guigui-janus",url:"https://guigui-janus-omni-supreme-intelligence.pages.dev",prive:1,nom:"Guigui Janus Omni-Suprême Intelligence",type:"Assistant d'orientation",d:"Mon assistant de carrière : profil, CV, portfolio, métiers, offres et candidatures, relié aux données publiques de l'emploi.",v:"img/sites/guigui-janus.jpg"},
+ {id:"these-site",url:"https://guilhem-mesnier.github.io/these-guilhem-mesnier/",nom:"L'IA, miroir de l'incommunication",type:"Thèse CIFRE",d:"Le site de mon projet de thèse : le projet en quinze parties, les collections de documents, les fiches de lecture et l'agenda.",v:"img/sites/these.jpg"},
+ {id:"en-nuances",url:"https://en-nuances.fr",nom:"En nuances",type:"Site officiel",d:"Le site d'En nuances, avec Catherine Pacheco : le podcast Parlons mieux, On s'dit tout ! et le calendrier de l'Avent 24 petits pas.",v:"img/sites/en-nuances.jpg"},
  {id:"pensees-de-guigui",nom:"Les pensées de Guigui",type:"Pensées",d:"146 pensées écrites de 2024 à 2025 : un mur, une roue pour en tirer une au hasard, un calendrier et une lecture une par une.",v:"img/sites/pensees.jpg"},
  {id:"reflexions",nom:"Guilhem Mesnier, Réflexions",type:"Essais et livres",d:"Réfléchir à voix haute : l'intelligence artificielle, l'argent, le travail, l'histoire et la culture, en essais et en livres.",v:"img/sites/reflexions.jpg"},
  {id:"guigui-academia",cache:1,nom:"Guigui Academia",type:"Essais",d:"Quatre essais longs : les relations, les machines, la perfection et les cycles de l'histoire.",v:"img/sites/academia.jpg"},
@@ -3087,9 +3092,9 @@ const SITES_TXT="Ces sites sont des projets personnels, faits à côté de mes �
 const carteSite=x=>`<a class="site-carte" href="#/site/${x.id}"><span class="apercu" style="background-image:url('${x.v}')"></span><span class="txt"><span class="badge-perso">Site personnel · ${x.type}</span><h3>${x.nom}</h3><p>${x.d}</p></span></a>`;
 function pageSite(id){const x=SITES.find(s=>s.id===id);if(!x)return pageUnivers("sites");document.title=`${x.nom} · Site personnel · Portfolio de Guilhem Mesnier`;
  return `<section class="site-page"><a class="btn pa-verre" href="#/univers/sites">← Tous les sites personnels</a><div style="margin-top:22px"><span class="badge-perso">Site personnel · ${x.type}</span><h1 style="margin:10px 0 0">${x.nom}</h1></div>
- <div class="avert"><b style="font-size:20px">ⓘ</b><span>${SITES_TXT}</span></div>
- <div class="actions"><a class="btn blanc" href="sites/${x.id}/index.html" target="_blank" rel="noopener">Ouvrir le site en grand ↗</a>${x.autre?`<a class="btn pa-verre" href="#/site/${x.autre[0]}">${x.autre[1]}</a>`:""}</div>
- <iframe class="site-cadre" src="sites/${x.id}/index.html" title="${x.nom}, site personnel" loading="lazy"></iframe></section>`}
+ <div class="avert"><b style="font-size:20px">ⓘ</b><span>${x.url?(x.prive?"Ce site est en ligne et protégé par un mot de passe : il ne s'affiche pas ici pour garder le portfolio léger. L'aperçu ci-dessous montre son accueil.":"Ce site est en ligne : il ne s'affiche pas ici pour garder le portfolio léger. L'aperçu ci-dessous montre son accueil."):SITES_TXT}</span></div>
+ <div class="actions"><a class="btn blanc" href="${x.url||`sites/${x.id}/index.html`}" target="_blank" rel="noopener">${x.url?"Ouvrir le site ↗":"Ouvrir le site en grand ↗"}</a>${x.autre?`<a class="btn pa-verre" href="#/site/${x.autre[0]}">${x.autre[1]}</a>`:""}</div>
+ ${x.url?`<a class="site-apercu-lien" href="${x.url}" target="_blank" rel="noopener" aria-label="Ouvrir ${x.nom}"><img src="${x.v}" alt="Aperçu de l'accueil de ${x.nom}" style="display:block;width:100%;height:auto;margin-top:22px;border-radius:18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6)"></a>`:`<iframe class="site-cadre" src="sites/${x.id}/index.html" title="${x.nom}, site personnel" loading="lazy"></iframe>`}</section>`}
 
 /* v16 : les studios parents (logos TMDB) et l'avant / après (affiche officielle TMDB contre ma version). Fan art, usage non commercial. */
 const STUDIO_REGLES={disney:/Guisney/i,pixar:/Gixar/i,warner:/^WG|GBO|\bWG\b/,paramount:/Guiguimount/i,universal:/Guniversal/i,sony:/GSony/i};
@@ -3831,8 +3836,9 @@ function centrerMarque(){return;const b=$("#barre"),mk=$(".marque");
 document.fonts&&document.fonts.ready.then(()=>poserMarque());document.addEventListener("touchstart",e=>{const m=e.target.closest&&e.target.closest("#barre a.marque");if(m){m.classList.add("tourne");setTimeout(()=>m.classList.remove("tourne"),700)}},{passive:true});addEventListener("resize",()=>{poserMarque();if(typeof placerLentille==="function")placerLentille()});
 poserMenu("pour");
 const VERSIONS=[["","Complète"],["sobre","Sans carrousel"],["pro","Plus professionnelle"],["effets","Plus d'effets"]];
+function allerLangue(a){const p=decodeURIComponent(location.pathname),en=a.dataset.lang==="en";const q=en?(/v\d+\.html$/.test(p)?p.replace(/\.html$/,"-en.html"):p.replace(/\.html$/," (English).html")):p.replace(/-en\.html$/,".html").replace(/ \(English\)\.html$/,".html");location.href=encodeURI(q)+location.search+location.hash;return false}
 function pied(){return `<footer><nav aria-label="Pied de page">${MENU.map(([h,n])=>`<a href="${h}">${n}</a>`).join("")}<a href="#/plan">Plan du site</a><a href="#/mentions">Mentions légales</a><a href="#/confidentialite">Confidentialité</a><a href="#/conditions">Conditions d'utilisation</a><a href="#/cookies">Cookies</a></nav>
-  ${pastilles()}<div class="ver">Version : ${VERSIONS.map(([v,n])=>`<button data-v="${v}" class="${(document.body.dataset.v||"")===v?"on":""}">${n}</button>`).join("")}</div>
+  ${pastilles()}<div class="ver">Version : ${VERSIONS.map(([v,n])=>`<button data-v="${v}" class="${(document.body.dataset.v||"")===v?"on":""}">${n}</button>`).join("")}</div><div class="ver langue"><a class="lang" data-lang="en" lang="en" hreflang="en" href="#" aria-label="Read this portfolio in English" onclick="return allerLangue(this)">🇬🇧 English</a></div>
   <p class="mention">© 2026 Guilhem Mesnier. Portfolio personnel. ${echap(MENTION)}</p></footer>`}
 function version(v){document.body.classList.remove("v-sobre","v-pro","v-effets");if(v)document.body.classList.add("v-"+v);document.body.dataset.v=v||"";
   const u=new URL(location.href);v?u.searchParams.set("v",v):u.searchParams.delete("v");history.replaceState(null,"",u);route()}
@@ -4011,5 +4017,5 @@ const SVG_AGR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 new MutationObserver(()=>{document.querySelectorAll(".holo[data-g]:not(.a-agr)").forEach(h=>{h.classList.add("a-agr");const b=document.createElement("button");b.type="button";b.className="agrandir";b.setAttribute("aria-label","Agrandir en plein écran");b.innerHTML=SVG_AGR;h.appendChild(b)})}).observe(document.body,{childList:true,subtree:true});
 document.addEventListener("click",e=>{const b=e.target.closest(".holo .agrandir");if(!b)return;setTimeout(()=>{if(!document.fullscreenElement){const f=document.querySelector("#visio .fenetre");(f.requestFullscreen||f.webkitRequestFullscreen||function(){}).call(f)}},60)},true);
 </script>
-</body>
+<script>window.allerLangue=function(a){location.href=(a.dataset.lang==="en"?"english.html":"index.html")+location.hash;return false}</script></body>
 </html>
